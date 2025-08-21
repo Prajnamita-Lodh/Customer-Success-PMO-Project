@@ -1,4 +1,5 @@
 # Project Management Report – OmniRetail Shop
+
 Retail businesses often struggle with falling customer satisfaction, inefficient resource allocation, and missed revenue opportunities. For OmniRetail Shop, these challenges directly impact growth, customer loyalty, and operational efficiency.
 
 To address these pain points, this project delivers a Project Management Report powered by Customer Success database analysis in Power BI and structured strategic planning in Notion AI. The report focuses on driving revenue, attracting and retaining customers, and streamlining operations through data-backed decision-making and effective PMO practices.
@@ -12,6 +13,9 @@ To address these pain points, this project delivers a Project Management Report 
 - Campaign Management : Targeted campaigns linked with resource and task tracking.
 
 ## [View the PMO Report](https://lodh-prajnamita.notion.site/Customer-Success-PMO-Dashboard-24bff499b57c80dd9715dace60016e30)
+
+## Tools Used:
+<img width="48" height="48" alt="Image" src="https://github.com/user-attachments/assets/8e61e394-82a9-4b8c-bc20-41ed77886744" />  <img width="48" height="48" alt="Image" src="https://github.com/user-attachments/assets/f2094f70-4818-4d85-9d6b-e8ab9326140d" /> <img width="50" height="50" alt="Image" src="https://github.com/user-attachments/assets/07ff8249-24bd-4804-8026-bbf5621f0053" />
 
 ## Project Components:
 ### Task Management
